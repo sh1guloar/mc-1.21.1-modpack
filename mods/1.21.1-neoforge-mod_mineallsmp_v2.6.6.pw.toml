@@ -1,0 +1,8 @@
+name = "MineAllSMP"
+filename = "1.21.1-neoForge-mod_MineAllSMP_v2.6.6.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9759/883/1.21.1-neoForge-mod_MineAllSMP_v2.6.6.jar"
+hash-format = "sha512"
+hash = "7dff7d621c1ef4e5c396b1c051c29bf77b37c722912fa49f0dc0629086ec170bfd8ec5a6a5052a4ebbdb3ec95701f922619e265a21d4562a3afc27af02094fd1"

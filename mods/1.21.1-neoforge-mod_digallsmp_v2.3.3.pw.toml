@@ -1,0 +1,8 @@
+name = "DigAllSMP"
+filename = "1.21.1-neoForge-mod_DigAllSMP_v2.3.3.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9759/916/1.21.1-neoForge-mod_DigAllSMP_v2.3.3.jar"
+hash-format = "sha512"
+hash = "fdfe8be4ad4644fea1a050292590848a099c8f74860c17a3a970faf5fcd8fbf02584a6d65ccd20c441a1002e48f3b94d16b6be9a070c23e1d41c437878b7bf2a"

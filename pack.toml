@@ -1,0 +1,13 @@
+name = "1.21.1 NeoForge Modpack"
+author = "sh1guloar"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "6e92ad2e9937441296f8e4f6c6f56106370e19a0ae9efb7b22c4728b4c7b29fc"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

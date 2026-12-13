@@ -1,0 +1,8 @@
+name = "CutAllSMP"
+filename = "1.21.1-neoForge-mod_CutAllSMP_v2.5.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9759/902/1.21.1-neoForge-mod_CutAllSMP_v2.5.2.jar"
+hash-format = "sha512"
+hash = "928b430f7a163b043df6590d3d3df21d2c7f8571dee013abc7d4dae6ffd019b1ffaaae438bfd1da4e1469eabfeddba511a843b79e2e2794873b261c0971a4002"
