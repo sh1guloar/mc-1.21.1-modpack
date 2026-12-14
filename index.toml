@@ -176,6 +176,11 @@ hash = "5e4712296152a745b631466212f188875abd6a20fd858708eb89cf20ee35073d"
 metafile = true
 
 [[files]]
+file = "mods/fzzy_config-0.7.7-fix1-1.21-neoforge.pw.toml"
+hash = "e2d542eb653150bcc40d946cb99849b8009fc8b36336779c6f1d27d35f87f3fe"
+metafile = true
+
+[[files]]
 file = "mods/geckolib-neoforge-1.21.1-4.9.6.pw.toml"
 hash = "6d13bc4a595a46c725de164af74ef0eee934349d674e8af0760761d2094a45e2"
 metafile = true
@@ -348,6 +353,11 @@ metafile = true
 [[files]]
 file = "mods/searchables-neoforge-1.21.1-1.0.2.pw.toml"
 hash = "2b2e4b8142bfa94b66e1dbe352272b4ea17ae00dabdcc825da4da18c03706a6b"
+metafile = true
+
+[[files]]
+file = "mods/sensible_stackables-neoforge-3.1.3-1.21.1.pw.toml"
+hash = "80662e1411df94641a9aaec8465e53251900ce13b5eaad231c7f32e5d75d1c8f"
 metafile = true
 
 [[files]]
