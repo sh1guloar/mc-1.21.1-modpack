@@ -1,0 +1,8 @@
+name = "BuildPrint 0.2.0 for 1.21.1 (NeoForge)"
+filename = "buildprint-neoforge-0.2.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pa8th8fX/versions/lYIh78Wg/buildprint-neoforge-0.2.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "d35433e82d77a717b83ba94413d66c2ae0b6f8240301efeabcf5ae767e9a6aa411c621eb452113eb80227b94d234e8add44890f5af2608f3156fb2e90abc38f0"

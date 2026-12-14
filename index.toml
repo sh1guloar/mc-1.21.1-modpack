@@ -61,6 +61,11 @@ hash = "35fd24d8279541292089065da1be7b416bc3057cf385045545613b9e461c9e1c"
 metafile = true
 
 [[files]]
+file = "mods/buildprint-neoforge-0.2.0-1.21.1.pw.toml"
+hash = "2660f67dfff07d0c5a3f0546d704a0cb154e5a24f1840d73fca177d91b94d948"
+metafile = true
+
+[[files]]
 file = "mods/caelus-neoforge-7.0.1-1.21.1.pw.toml"
 hash = "4b85dfd3bb4c013002ba82b4c3cbe86a23f06b7113b5627a841f655c2be49795"
 metafile = true
