@@ -1,0 +1,8 @@
+name = "[Fabric/Forge/Neo] 1.21.1-3.7"
+filename = "inventorytotem-1.21.1-3.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yQj7xqEM/versions/73TDIZ5U/inventorytotem-1.21.1-3.7.jar"
+hash-format = "sha512"
+hash = "37da76fcbf29c1e37fa4e90571ae927a1fe03723accbab1d65078113e6252463894f7a1703ea5db260ff9ca44bdba5297d86cc336ff9e0e0d6a9779ce8fdcbd9"
