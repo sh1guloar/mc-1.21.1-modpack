@@ -361,6 +361,11 @@ hash = "80662e1411df94641a9aaec8465e53251900ce13b5eaad231c7f32e5d75d1c8f"
 metafile = true
 
 [[files]]
+file = "mods/shared_pets-neoforge-1.21.1-1.0.0.pw.toml"
+hash = "01c3ff81880ff05365453abb27e383847b94de41dad3f42dbc0e88173da498c4"
+metafile = true
+
+[[files]]
 file = "mods/shulkerboxtooltip-neoforge-5.1.9-1.21.1.pw.toml"
 hash = "98c6a0d97f6f4a5ec4f47e3c2fc46159e1851a7324741e70d74ae4c1708bb9fe"
 metafile = true
