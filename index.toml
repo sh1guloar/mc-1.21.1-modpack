@@ -46,6 +46,11 @@ hash = "5835d9d493731ec09d1bae2131ab734b7f1ca544bd3aed156ec66bd5340f5cda"
 metafile = true
 
 [[files]]
+file = "mods/badoptimizations-3.0.1-1.20.6-1.21.8.pw.toml"
+hash = "88d768d21a086975e1750a0ce015edcd78c486b598bd40327b9383f12783efd6"
+metafile = true
+
+[[files]]
 file = "mods/balm-neoforge-1.21.1-21.0.68.pw.toml"
 hash = "ed56b7beda8eee9d5a9ac2d032f0b11c62de6b9167f4b8dc8c24bf061802c195"
 metafile = true
@@ -191,6 +196,11 @@ hash = "c38e0e767b9fdff685b6ca241ef23a859f5fe472e5706119dfc193b082645986"
 metafile = true
 
 [[files]]
+file = "mods/fastsuite-1.21.1-6.0.7.pw.toml"
+hash = "c3c1a45e1bb3789aa38e492dda8101762c8c8c5009b2199d91f940af40a17dcf"
+metafile = true
+
+[[files]]
 file = "mods/ferritecore-7.0.3-neoforge.pw.toml"
 hash = "5e4712296152a745b631466212f188875abd6a20fd858708eb89cf20ee35073d"
 metafile = true
@@ -316,6 +326,16 @@ hash = "92c83cce5ce9027b0024e4c3880c2aade591378de059bc85f3972fa55b92b37c"
 metafile = true
 
 [[files]]
+file = "mods/modernfix-neoforge-5.28.0-mc1.21.1.pw.toml"
+hash = "4066daa6db7c6b98a41404b7491f516103a815708e3bfeb98d00871ec8675597"
+metafile = true
+
+[[files]]
+file = "mods/moreculling-neoforge-1.21.1-1.0.11.pw.toml"
+hash = "b80bf1c4916865f6c20e28815c5447d59927849b8dcbc0bff38917f15370aeac"
+metafile = true
+
+[[files]]
 file = "mods/naturescompass-1.21.1-3.4.0-neoforge.pw.toml"
 hash = "37e1b1f9abbf564578daf7af9d7869884ac1a6de54423c5fdaea15672833420b"
 metafile = true
@@ -323,6 +343,11 @@ metafile = true
 [[files]]
 file = "mods/neat-1.21-47-neoforge.pw.toml"
 hash = "bace7b8c102baa01ed2c69445bcf654ce80e1898b4ad1d977e1b523c7762a61c"
+metafile = true
+
+[[files]]
+file = "mods/noisium-neoforge-2.3.0-mc1.21-1.21.1.pw.toml"
+hash = "def3eed40ab0d7c3ee0c614d93128e32a3ce46e8f9dcf58247bef0547e5ac12b"
 metafile = true
 
 [[files]]
@@ -343,6 +368,11 @@ metafile = true
 [[files]]
 file = "mods/ping-wheel-1.12.2-neoforge-1.21.1.pw.toml"
 hash = "875b978a96b10b2894909f01ad4d0e3063b1235c467c9d0973174552871f4caf"
+metafile = true
+
+[[files]]
+file = "mods/placebo-1.21.1-9.9.4.pw.toml"
+hash = "0e5e05646c017af755c56d95628e17ce7e29318cd3355cf7ca85120e680f724d"
 metafile = true
 
 [[files]]
@@ -486,9 +516,33 @@ hash = "286587452f8fddb7e86f274f6d08418caf3a06a0659ed88f2dbbc5baa872ef27"
 metafile = true
 
 [[files]]
+file = "config/badoptimizations.txt"
+hash = "42dfa4a070dd142d3c9ccc1a1074482efa63eb816b9181c95dc5a6a11bf144f8"
+
+[[files]]
+file = "config/entityculling.json"
+hash = "c95a4d5be8510d8586702cdca7e734992c0220bf293e254d82c16af07e3d2e18"
+
+[[files]]
 file = "config/fasterladderclimbing-client.toml"
 hash = "021a4ea6dda622dd0291b9c3a0e872de077db9cb9c60929259da96cfaa18d5e4"
 
 [[files]]
+file = "config/immediatelyfast.json"
+hash = "f6168d1104ea9de8130ce0167e7dcf9fd3403d0b5e22dfa822ef289fbf27a3ef"
+
+[[files]]
 file = "config/irons_spellbooks-client.toml"
 hash = "16a303dada2996ef2ab4a5da773d11015c6fb576201ecfda40d5da7777923566"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "740a90f38d2d0dbc8e98957797bbd310e8b4d4a3a09e9edde3ab872f4ba5a498"
+
+[[files]]
+file = "config/moreculling.toml"
+hash = "f9233fb677438a32f472a50f7672974678ac99c7584ee40e9e8c226e8f672ca8"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "bb711c40a8d015d1d530ec48b012b9a029dccd6a042bb64021606e7e2ae5a51d"
