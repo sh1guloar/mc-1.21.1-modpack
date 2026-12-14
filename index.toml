@@ -26,6 +26,11 @@ hash = "5e1251452e1b50eb5ba317c660d25a160b229d6f7a56f3c6cddab05a7e6986b9"
 metafile = true
 
 [[files]]
+file = "mods/ambientsounds_neoforge_v6.3.12_mc1.21.1.pw.toml"
+hash = "d112ca0c6ce7cc75b2b3fb65c7f242037aaa508539599695ae9e28bc9a5c8392"
+metafile = true
+
+[[files]]
 file = "mods/appleskin-neoforge-mc1.21-3.0.9.pw.toml"
 hash = "3f257567c60f43123af72c85cd954b44efd48b7444f632ded016a646ba3ebf3c"
 metafile = true
@@ -68,6 +73,11 @@ metafile = true
 [[files]]
 file = "mods/caelus-neoforge-7.0.1-1.21.1.pw.toml"
 hash = "4b85dfd3bb4c013002ba82b4c3cbe86a23f06b7113b5627a841f655c2be49795"
+metafile = true
+
+[[files]]
+file = "mods/chat_heads-0.15.7-neoforge-1.21.pw.toml"
+hash = "38bf9167688e6529b0ab8595d463908ec6445c76693d636e1dcbaacc21a810bd"
 metafile = true
 
 [[files]]
@@ -116,6 +126,11 @@ hash = "c402ded2457a4f83a28a72c7c494e6eba9c3622bfa0720aa14f6bb003bfcb5ba"
 metafile = true
 
 [[files]]
+file = "mods/creativecore_neoforge_v2.13.58_mc1.21.1.pw.toml"
+hash = "87bf3fc187a17291f7818d9379fc02e3d2dc6653e5d4e2417343aa89bced2f07"
+metafile = true
+
+[[files]]
 file = "mods/curios-neoforge-9.6.1-1.21.1.pw.toml"
 hash = "3140c3b0c69fa411a120aae7fea6c13ed3fbd4fd6ca94609bd06bb0445403425"
 metafile = true
@@ -128,6 +143,11 @@ metafile = true
 [[files]]
 file = "mods/deeperdarker-neoforge-1.21.1-1.4.1.pw.toml"
 hash = "082569f31c6f751a11e50a2171b21cd8ff373cd1d2300dde64fb970d9907e83a"
+metafile = true
+
+[[files]]
+file = "mods/doubledoors-1.21.1-7.5.pw.toml"
+hash = "29af2a8915b9d1faa983a2673bd7813757e089d501d149fbe1339ff079b544c0"
 metafile = true
 
 [[files]]
@@ -188,6 +208,11 @@ metafile = true
 [[files]]
 file = "mods/globalxp-neoforge-1.21.1-1.12.pw.toml"
 hash = "85d9fcc2e9d9fb7e1f447fa8f644c5d7c542c849a87967fa6adbd26156280b26"
+metafile = true
+
+[[files]]
+file = "mods/healingcampfire-1.21.1-7.1.pw.toml"
+hash = "e287eff2b3cd5a4c98004227aa63e6ad51b79854bba5d384fdc3ae169555881d"
 metafile = true
 
 [[files]]
@@ -311,6 +336,16 @@ hash = "dc79ce74755e73f5e5f6914c45a3cc140f3aaa40575f27e33013567cc1bccf3d"
 metafile = true
 
 [[files]]
+file = "mods/particular-1.21.1-neoforge-1.6.2.pw.toml"
+hash = "881bc1806114587616196454c934c6562d2b471231ffba0adc6fc0c4265293f5"
+metafile = true
+
+[[files]]
+file = "mods/ping-wheel-1.12.2-neoforge-1.21.1.pw.toml"
+hash = "875b978a96b10b2894909f01ad4d0e3063b1235c467c9d0973174552871f4caf"
+metafile = true
+
+[[files]]
 file = "mods/player-animation-lib-forge-2.0.4-1.21.1.pw.toml"
 hash = "4c94ee408903be3b570c51ec5b51b833fde43ac860c35df89dcc3e9fefde975c"
 metafile = true
@@ -413,6 +448,11 @@ metafile = true
 [[files]]
 file = "mods/toms_storage-1.21-2.4.2.pw.toml"
 hash = "93f57d268f2f6e40c4c3a7ebd32f45807ccf930d6bf2d50719fb15590be2a212"
+metafile = true
+
+[[files]]
+file = "mods/torchmaster-neoforge-1.21.1-21.1.13.pw.toml"
+hash = "9d2a136031f1e5316df0278f0c8fed9275af4ddfefa81531f8665d012174d532"
 metafile = true
 
 [[files]]
