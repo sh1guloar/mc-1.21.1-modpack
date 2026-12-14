@@ -444,3 +444,11 @@ metafile = true
 file = "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.pw.toml"
 hash = "286587452f8fddb7e86f274f6d08418caf3a06a0659ed88f2dbbc5baa872ef27"
 metafile = true
+
+[[files]]
+file = "config/fasterladderclimbing-client.toml"
+hash = "021a4ea6dda622dd0291b9c3a0e872de077db9cb9c60929259da96cfaa18d5e4"
+
+[[files]]
+file = "config/irons_spellbooks-client.toml"
+hash = "16a303dada2996ef2ab4a5da773d11015c6fb576201ecfda40d5da7777923566"
