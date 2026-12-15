@@ -26,11 +26,6 @@ hash = "5e1251452e1b50eb5ba317c660d25a160b229d6f7a56f3c6cddab05a7e6986b9"
 metafile = true
 
 [[files]]
-file = "mods/ambientsounds_neoforge_v6.3.12_mc1.21.1.pw.toml"
-hash = "d112ca0c6ce7cc75b2b3fb65c7f242037aaa508539599695ae9e28bc9a5c8392"
-metafile = true
-
-[[files]]
 file = "mods/appleskin-neoforge-mc1.21-3.0.9.pw.toml"
 hash = "3f257567c60f43123af72c85cd954b44efd48b7444f632ded016a646ba3ebf3c"
 metafile = true
@@ -128,11 +123,6 @@ metafile = true
 [[files]]
 file = "mods/corpse-neoforge-1.21.1-1.1.22.pw.toml"
 hash = "c402ded2457a4f83a28a72c7c494e6eba9c3622bfa0720aa14f6bb003bfcb5ba"
-metafile = true
-
-[[files]]
-file = "mods/creativecore_neoforge_v2.13.58_mc1.21.1.pw.toml"
-hash = "87bf3fc187a17291f7818d9379fc02e3d2dc6653e5d4e2417343aa89bced2f07"
 metafile = true
 
 [[files]]
