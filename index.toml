@@ -552,11 +552,11 @@ hash = "16a303dada2996ef2ab4a5da773d11015c6fb576201ecfda40d5da7777923566"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "740a90f38d2d0dbc8e98957797bbd310e8b4d4a3a09e9edde3ab872f4ba5a498"
+hash = "474e504493237ff99207b12965d34e8f231ee05f17c933dc38742fe27e4e12ad"
 
 [[files]]
 file = "config/moreculling.toml"
-hash = "f9233fb677438a32f472a50f7672974678ac99c7584ee40e9e8c226e8f672ca8"
+hash = "98ae620296d06a2d30579adbdf0c8c79a498cbea7cec4c36a3ccfe23395930b1"
 
 [[files]]
 file = "config/sodium-options.json"
@@ -577,3 +577,7 @@ hash = "6cfe819385e68dc6c13dd3ae93ef2d6990b0c60b53ce1972c125ba173a355a4b"
 [[files]]
 file = "config/xaerohud.txt"
 hash = "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
+
+[[files]]
+file = "config/yes_steve_model-client.toml"
+hash = "4d0e2c375cf2419a832177e6b401b5e18216e6fc46a040fda25db4e5995bea60"
