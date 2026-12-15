@@ -537,7 +537,7 @@ metafile = true
 
 [[files]]
 file = "config/ModernUI/client.toml"
-hash = "3244aa30794243857dd14d8e167744e84078c1a314d1d8701f0974e6ddb00420"
+hash = "9981a3cbddd788966ae889d0c063048c6e60874e614398c75ca3de25ddc8ceaa"
 
 [[files]]
 file = "config/ModernUI/text.toml"
