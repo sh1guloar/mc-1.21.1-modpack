@@ -19,7 +19,7 @@
 	[UI.ManaBar]
 		#By default (Contextual), the mana bar only appears when you are holding a magic item or are not at max mana.
 		#Allowed Values: Never, Always, Contextual
-		manaBarDisplay = "Always"
+		manaBarDisplay = "Contextual"
 		#Used to adjust mana bar's position (11 is one full hunger bar up).
 		manaBarXOffset = 0
 		manaBarYOffset = 0
@@ -32,7 +32,7 @@
 	[UI.SpellBar]
 		#By default (Always), the spell bar always shows the spells in your equipped spellbook. Contextual will hide them when not in use.
 		#Allowed Values: Never, Always, Contextual
-		spellBarDisplay = "Always"
+		spellBarDisplay = "Contextual"
 		#Used to adjust spell bar's position.
 		spellBarXOffset = 0
 		spellBarYOffset = 0

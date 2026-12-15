@@ -537,7 +537,7 @@ metafile = true
 
 [[files]]
 file = "config/ModernUI/client.toml"
-hash = "9981a3cbddd788966ae889d0c063048c6e60874e614398c75ca3de25ddc8ceaa"
+hash = "ffdceb1be0d8815b92c1cf407a489309200573b058bfce7efcdf986ed7e4b825"
 
 [[files]]
 file = "config/ModernUI/text.toml"
@@ -561,7 +561,7 @@ hash = "f6168d1104ea9de8130ce0167e7dcf9fd3403d0b5e22dfa822ef289fbf27a3ef"
 
 [[files]]
 file = "config/irons_spellbooks-client.toml"
-hash = "16a303dada2996ef2ab4a5da773d11015c6fb576201ecfda40d5da7777923566"
+hash = "0e245770d87a0d057686af9f03d116d4646a07f24669a856782d0360ccd6d2de"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
