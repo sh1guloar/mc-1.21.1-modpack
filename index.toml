@@ -526,6 +526,11 @@ hash = "286587452f8fddb7e86f274f6d08418caf3a06a0659ed88f2dbbc5baa872ef27"
 metafile = true
 
 [[files]]
+file = "mods/ysm-2.6.5-neoforge-mc1.21.1-release.pw.toml"
+hash = "8569d89771567c1ed7a9e77f126c3a6b3c101f890b006e9d4d488fb79cf41154"
+metafile = true
+
+[[files]]
 file = "config/badoptimizations.txt"
 hash = "42dfa4a070dd142d3c9ccc1a1074482efa63eb816b9181c95dc5a6a11bf144f8"
 
