@@ -356,6 +356,11 @@ hash = "8431fb20bf57419d612ec98518640d0c94dea027b687790a414cb4f73d1dc1aa"
 metafile = true
 
 [[files]]
+file = "mods/open-parties-and-claims-neoforge-1.21.1-0.34.1.pw.toml"
+hash = "fa00a941c0a57857657b7ce08351ace32b69ebfea421eef129f417cd9361001e"
+metafile = true
+
+[[files]]
 file = "mods/owo-lib-neoforge-0.12.15.6-beta.1-1.21.pw.toml"
 hash = "dc79ce74755e73f5e5f6914c45a3cc140f3aaa40575f27e33013567cc1bccf3d"
 metafile = true
