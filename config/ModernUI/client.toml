@@ -1,0 +1,14 @@
+[screen]
+	blurEffect = false
+	additionalBlurEffect = false
+	overrideVanillaBlur = false
+
+[tooltip]
+	enable = false
+
+[general]
+	ding = false
+
+[font]
+	firstFontFamily = "Meiryo"
+	fallbackFontFamilyList = ["Yu Gothic UI", "BIZ UDPGothic", "Segoe UI"]
