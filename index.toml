@@ -166,6 +166,11 @@ hash = "6d9feaa5842c154cafdc70166432db47aaefe520cc594b788dd641eb53415276"
 metafile = true
 
 [[files]]
+file = "mods/easyanvils-v21.1.0-1.21.1-neoforge.pw.toml"
+hash = "af5e603a1939ce94c49d054a10b1103716bbcb40e41ef414fd28e2e96ad77ca8"
+metafile = true
+
+[[files]]
 file = "mods/easymagic-v21.1.4-1.21.1-neoforge.pw.toml"
 hash = "0a747cdf0da7faad7a120e5feea7c3e7167f32ea4315d140fa7d61f775cd6af8"
 metafile = true
