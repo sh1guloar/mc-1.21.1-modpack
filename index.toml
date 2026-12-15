@@ -441,6 +441,11 @@ hash = "98c6a0d97f6f4a5ec4f47e3c2fc46159e1851a7324741e70d74ae4c1708bb9fe"
 metafile = true
 
 [[files]]
+file = "mods/skinlayers3d-neoforge-1.12.0-mc1.21.1.pw.toml"
+hash = "8d2c603b778eced3cf6e79136c5ba779aaf3dd281594910b05547ff2478ad3cf"
+metafile = true
+
+[[files]]
 file = "mods/sodium-extra-neoforge-0.9.5-mc1.21.1.pw.toml"
 hash = "472ef3ee80b23651f62948fd240cafa8c203d23e03e929186202e038433d6c38"
 metafile = true
