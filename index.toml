@@ -537,11 +537,11 @@ metafile = true
 
 [[files]]
 file = "config/ModernUI/client.toml"
-hash = "9b398977ccd9e4fa4414c4074778c9bd6bdf1c5a5404e60445f805418c167aa9"
+hash = "3244aa30794243857dd14d8e167744e84078c1a314d1d8701f0974e6ddb00420"
 
 [[files]]
 file = "config/ModernUI/text.toml"
-hash = "ce499f38186afdf90a47f7a8f279f0c2b4e556b94fb87eae292bb03c1b59bd3a"
+hash = "fac24fdf00ea980173b598b787ed94e6cc6125a34e4b59f367c5785dbcd327f7"
 
 [[files]]
 file = "config/badoptimizations.txt"
