@@ -560,7 +560,7 @@ hash = "f6168d1104ea9de8130ce0167e7dcf9fd3403d0b5e22dfa822ef289fbf27a3ef"
 
 [[files]]
 file = "config/inventoryhud-client.toml"
-hash = "979feb6dccd6da71f0817d6962eb738661a0f2b6b4daf46b9cbdbc6d99b9cc4c"
+hash = "94f368a72c6cf4bbd2f64bbb8b5e952043c62bd5e37bdfe15e23848322824bc2"
 
 [[files]]
 file = "config/irons_spellbooks-client.toml"
