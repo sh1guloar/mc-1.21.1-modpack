@@ -146,11 +146,6 @@ hash = "29af2a8915b9d1faa983a2673bd7813757e089d501d149fbe1339ff079b544c0"
 metafile = true
 
 [[files]]
-file = "mods/duradisplay-1.21.1-neoforge-2.1.1.pw.toml"
-hash = "3e6af7be8b43c8bb331961ec0bf6b9b7176f9fd9b030d816ad698cff69b341c3"
-metafile = true
-
-[[files]]
 file = "mods/dynamic-fps-3.11.4-minecraft-1.21.0-neoforge.pw.toml"
 hash = "e231fa76f5ea5583c4820f9de2835582651ebc318bcbe1bb4d8ee65138f71a17"
 metafile = true
@@ -486,6 +481,11 @@ hash = "00a52e5b0adfaaa58b4c2000c3a51d09c3f2b8790cd8c069dfe44c56a45471bd"
 metafile = true
 
 [[files]]
+file = "mods/tillitbreaks-1.0.1-1.21.1.pw.toml"
+hash = "ede21e3b889a5fc5b73b6a089fce7192ef82c2de0108d7102508876e83f0d867"
+metafile = true
+
+[[files]]
 file = "mods/toms_storage-1.21-2.4.2.pw.toml"
 hash = "93f57d268f2f6e40c4c3a7ebd32f45807ccf930d6bf2d50719fb15590be2a212"
 metafile = true
@@ -523,6 +523,11 @@ metafile = true
 [[files]]
 file = "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.pw.toml"
 hash = "286587452f8fddb7e86f274f6d08418caf3a06a0659ed88f2dbbc5baa872ef27"
+metafile = true
+
+[[files]]
+file = "mods/yet_another_config_lib_v3-3.8.2-1.21.1-neoforge.pw.toml"
+hash = "08987994f66c802384efcbc3afe10c8521a5de3d40e8a8ff505821bbb75f5317"
 metafile = true
 
 [[files]]

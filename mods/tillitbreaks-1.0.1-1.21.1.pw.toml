@@ -1,0 +1,8 @@
+name = "1.0.1 for NeoForge 1.21.1"
+filename = "tillitbreaks-1.0.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GG12dlQh/versions/vKCn89n1/tillitbreaks-1.0.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "e2f45dd03a4bf7d2ed3632f1bb1ce69776d144b6dd41c16e79f26f4d8ad835d31218338ce06fba6722c5521691baa47dbb158c6e67e7a7a5852e91c68f823214"
