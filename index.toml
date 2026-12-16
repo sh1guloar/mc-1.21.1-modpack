@@ -171,11 +171,6 @@ hash = "96387b7944400f92d75c3db4c10aecb9a291ff399049608a27a2c178e49c0a55"
 metafile = true
 
 [[files]]
-file = "mods/enchdesc-neoforge-1.21.1-21.1.11.pw.toml"
-hash = "333bec742833d6cad093ba51595db05e0ef64aa1e126d9c17a12ff4555c41ba0"
-metafile = true
-
-[[files]]
 file = "mods/entityculling-neoforge-1.12.3-mc1.21.1.pw.toml"
 hash = "5d4f2d4de3728ba13bd7527e16bcbb107114f1b4da8abbb92317f4856d9f93f6"
 metafile = true
@@ -568,7 +563,7 @@ hash = "98ae620296d06a2d30579adbdf0c8c79a498cbea7cec4c36a3ccfe23395930b1"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "bb711c40a8d015d1d530ec48b012b9a029dccd6a042bb64021606e7e2ae5a51d"
+hash = "e0b4c907a8bc0ffcc3aae5a4b3fc44602349a8719313a9e292616a10393f4703"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
