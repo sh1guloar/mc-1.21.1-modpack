@@ -481,11 +481,6 @@ hash = "00a52e5b0adfaaa58b4c2000c3a51d09c3f2b8790cd8c069dfe44c56a45471bd"
 metafile = true
 
 [[files]]
-file = "mods/tillitbreaks-1.0.1-1.21.1.pw.toml"
-hash = "ede21e3b889a5fc5b73b6a089fce7192ef82c2de0108d7102508876e83f0d867"
-metafile = true
-
-[[files]]
 file = "mods/toms_storage-1.21-2.4.2.pw.toml"
 hash = "93f57d268f2f6e40c4c3a7ebd32f45807ccf930d6bf2d50719fb15590be2a212"
 metafile = true
@@ -523,11 +518,6 @@ metafile = true
 [[files]]
 file = "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.pw.toml"
 hash = "286587452f8fddb7e86f274f6d08418caf3a06a0659ed88f2dbbc5baa872ef27"
-metafile = true
-
-[[files]]
-file = "mods/yet_another_config_lib_v3-3.8.2-1.21.1-neoforge.pw.toml"
-hash = "08987994f66c802384efcbc3afe10c8521a5de3d40e8a8ff505821bbb75f5317"
 metafile = true
 
 [[files]]
