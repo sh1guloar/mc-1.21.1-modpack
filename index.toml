@@ -534,6 +534,10 @@ file = "config/ModernUI/text.toml"
 hash = "fac24fdf00ea980173b598b787ed94e6cc6125a34e4b59f367c5785dbcd327f7"
 
 [[files]]
+file = "config/ad_astra-client.jsonc"
+hash = "65dd8ef69a172d14d36a41394c6c4c34c53649f88e40840320254d7274b494f5"
+
+[[files]]
 file = "config/badoptimizations.txt"
 hash = "42dfa4a070dd142d3c9ccc1a1074482efa63eb816b9181c95dc5a6a11bf144f8"
 
